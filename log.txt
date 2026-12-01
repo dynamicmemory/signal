@@ -1208,3 +1208,20 @@
 2026-11-23 15:20:19.577958 - [DatabaseManager][update_table] - Updating table - BTCUSDT_W
 2026-11-23 15:20:19.578090 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1
 2026-11-23 15:20:19.795777 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_W table to csv
+2026-12-01 10:49:15.871400 - [DatabaseManager][update_table] - Updating table - BTCUSDT_240
+2026-12-01 10:49:15.871994 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:47
+2026-12-01 10:49:21.049525 - [DatabaseManager][update_table] - Updating table - BTCUSDT_15
+2026-12-01 10:49:21.077565 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:750
+2026-12-01 10:49:21.356961 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_15 table to csv
+2026-12-01 10:49:21.361028 - [DatabaseManager][update_table] - Updating table - BTCUSDT_60
+2026-12-01 10:49:21.361129 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:187
+2026-12-01 10:49:21.553484 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_60 table to csv
+2026-12-01 10:49:21.554700 - [DatabaseManager][update_table] - Updating table - BTCUSDT_240
+2026-12-01 10:49:21.554777 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:0
+2026-12-01 10:49:21.563748 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_240 table to csv
+2026-12-01 10:49:21.564216 - [DatabaseManager][update_table] - Updating table - BTCUSDT_D
+2026-12-01 10:49:21.564331 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:8
+2026-12-01 10:49:21.736367 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_D table to csv
+2026-12-01 10:49:21.736824 - [DatabaseManager][update_table] - Updating table - BTCUSDT_W
+2026-12-01 10:49:21.736934 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1
+2026-12-01 10:49:21.905633 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_W table to csv
