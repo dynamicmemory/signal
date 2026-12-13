@@ -1225,3 +1225,20 @@
 2026-12-01 10:49:21.736824 - [DatabaseManager][update_table] - Updating table - BTCUSDT_W
 2026-12-01 10:49:21.736934 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1
 2026-12-01 10:49:21.905633 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_W table to csv
+2026-12-13 12:37:12.363214 - [DatabaseManager][update_table] - Updating table - BTCUSDT_240
+2026-12-13 12:37:12.363999 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:72
+2026-12-13 12:37:14.604925 - [DatabaseManager][update_table] - Updating table - BTCUSDT_15
+2026-12-13 12:37:14.610650 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1159
+2026-12-13 12:37:14.915689 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_15 table to csv
+2026-12-13 12:37:14.923511 - [DatabaseManager][update_table] - Updating table - BTCUSDT_60
+2026-12-13 12:37:14.924302 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:290
+2026-12-13 12:37:15.125047 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_60 table to csv
+2026-12-13 12:37:15.126832 - [DatabaseManager][update_table] - Updating table - BTCUSDT_240
+2026-12-13 12:37:15.126970 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:0
+2026-12-13 12:37:15.140656 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_240 table to csv
+2026-12-13 12:37:15.141724 - [DatabaseManager][update_table] - Updating table - BTCUSDT_D
+2026-12-13 12:37:15.141868 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:12
+2026-12-13 12:37:15.313090 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_D table to csv
+2026-12-13 12:37:15.313601 - [DatabaseManager][update_table] - Updating table - BTCUSDT_W
+2026-12-13 12:37:15.313706 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1
+2026-12-13 12:37:15.478630 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_W table to csv
