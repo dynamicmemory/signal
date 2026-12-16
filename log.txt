@@ -1242,3 +1242,20 @@
 2026-12-13 12:37:15.313601 - [DatabaseManager][update_table] - Updating table - BTCUSDT_W
 2026-12-13 12:37:15.313706 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1
 2026-12-13 12:37:15.478630 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_W table to csv
+2026-12-16 12:08:47.903306 - [DatabaseManager][update_table] - Updating table - BTCUSDT_240
+2026-12-16 12:08:47.904546 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:18
+2026-12-16 12:08:55.073207 - [DatabaseManager][update_table] - Updating table - BTCUSDT_15
+2026-12-16 12:08:55.101642 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:286
+2026-12-16 12:08:55.393399 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_15 table to csv
+2026-12-16 12:08:55.397475 - [DatabaseManager][update_table] - Updating table - BTCUSDT_60
+2026-12-16 12:08:55.397583 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:72
+2026-12-16 12:08:55.602161 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_60 table to csv
+2026-12-16 12:08:55.603482 - [DatabaseManager][update_table] - Updating table - BTCUSDT_240
+2026-12-16 12:08:55.603566 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:0
+2026-12-16 12:08:55.612930 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_240 table to csv
+2026-12-16 12:08:55.613691 - [DatabaseManager][update_table] - Updating table - BTCUSDT_D
+2026-12-16 12:08:55.613827 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:3
+2026-12-16 12:08:55.791417 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_D table to csv
+2026-12-16 12:08:55.791997 - [DatabaseManager][update_table] - Updating table - BTCUSDT_W
+2026-12-16 12:08:55.792125 - [DatabaseManager][calculate_missing_rows] - Number of candles to retreive:1
+2026-12-16 12:08:55.957434 - [DatabaseManager][export_csv] - Successfully exported BTCUSDT_W table to csv
